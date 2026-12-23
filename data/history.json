@@ -1,405 +1,405 @@
 {
-  "lastUpdated": "2026-12-22T13:29:34.0587817Z",
   "repos": {
-    "dafthack/MailSniper": {
-      "stars": 3296,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "ChrisTitusTech/winutil": {
-      "stars": 68667,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "Microsoft365DSC/Microsoft365DSC": {
-      "stars": 2498,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "mantvydasb/RedTeaming-Tactics-and-Techniques": {
-      "stars": 4775,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "samratashok/nishang": {
-      "stars": 10278,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "Kiterlin/anti-defensive-writing": {
-      "stars": 2754,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "denverdino/k8s-for-docker-desktop": {
-      "stars": 5023,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "dafthack/DomainPasswordSpray": {
-      "stars": 2113,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "0x6d69636b/windows_hardening": {
-      "stars": 2689,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "mandiant/flare-vm": {
-      "stars": 9453,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "ScoopInstaller/Extras": {
-      "stars": 2194,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "actions/runner-images": {
-      "stars": 13666,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "admindroid-community/powershell-scripts": {
-      "stars": 2052,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "jamesstringer90/Easy-GPU-PV": {
-      "stars": 5565,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "Disassembler0/Win10-Initial-Setup-Script": {
-      "stars": 4617,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "EmpireProject/Empire": {
-      "stars": 7853,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "Integration-IT/Active-Directory-Exploitation-Cheat-Sheet": {
-      "stars": 2797,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "PowerShellEmpire/PowerTools": {
-      "stars": 2219,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "scipag/HardeningKitty": {
-      "stars": 1910,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "Tavris1/ComfyUI-Easy-Install": {
-      "stars": 2200,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "jenkinsci/docker": {
-      "stars": 7726,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
+    "hotvulcan/Thanos.sh": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2953
     },
     "dahlbyk/posh-git": {
-      "stars": 8289,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "FuzzySecurity/PowerShell-Suite": {
-      "stars": 2751,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "devblackops/Terminal-Icons": {
-      "stars": 2964,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "dfinke/ImportExcel": {
-      "stars": 2752,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "dotnet/blazor": {
-      "stars": 9232,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "Cloud-Architekt/AzureAD-Attack-Defense": {
-      "stars": 2596,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "mgeeky/Penetration-Testing-Tools": {
-      "stars": 3061,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "JanDeDobbeleer/oh-my-posh2": {
-      "stars": 5203,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "zhaoxuya520/reverse-skill": {
-      "stars": 46703,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "microsoft/sql-server-samples": {
-      "stars": 11342,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "SpotX-Official/SpotX": {
-      "stars": 23986,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "danielbohannon/Invoke-Obfuscation": {
-      "stars": 4359,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "farag2/Sophia-Script-for-Windows": {
-      "stars": 10059,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "psmux/psmux": {
-      "stars": 4020,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "Micke-K/IntuneManagement": {
-      "stars": 2164,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "api0cradle/UltimateAppLockerByPassList": {
-      "stars": 2101,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "hak5/bashbunny-payloads": {
-      "stars": 2998,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "janikvonrotz/awesome-powershell": {
-      "stars": 5428,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "k8gege/K8tools": {
-      "stars": 6259,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "YOURSJEYO/claude-switcher": {
-      "stars": 1921,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "chocolatey-archive/chocolatey": {
-      "stars": 2788,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "Raphire/Win11Debloat": {
-      "stars": 66459,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "microsoft/WindowsDeveloperConfig": {
-      "stars": 3655,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "cmderdev/cmder": {
-      "stars": 27029,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "Atlas-OS/Atlas": {
-      "stars": 22737,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "omerbsezer/Fast-Kubernetes": {
-      "stars": 3889,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "javaht/claude-desktop-zh-cn": {
-      "stars": 9378,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "monoxgas/sRDI": {
-      "stars": 2572,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "pester/Pester": {
-      "stars": 3408,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "ChrisTitusTech/win10script": {
-      "stars": 3472,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "peewpw/Invoke-PSImage": {
-      "stars": 2185,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "SpecterOps/BloodHound-Legacy": {
-      "stars": 10651,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "GuDaStudio/skills": {
-      "stars": 2001,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "0xsyr0/OSCP": {
-      "stars": 3913,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "rasta-mouse/Sherlock": {
-      "stars": 2029,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 8289
     },
     "MicrosoftDocs/Virtualization-Documentation": {
-      "stars": 1924,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 1924
     },
-    "zoicware/RemoveWindowsAI": {
-      "stars": 13650,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
+    "PowerShellEmpire/PowerTools": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2219
     },
-    "PowerShellOrg/PSKoans": {
-      "stars": 1897,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
+    "ChrisTitusTech/winutil": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 68915
     },
-    "Romanitho/Winget-AutoUpdate": {
-      "stars": 2070,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
+    "dfinke/ImportExcel": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2752
     },
-    "itm4n/PrivescCheck": {
-      "stars": 4051,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "Azure/Microsoft-Defender-for-Cloud": {
-      "stars": 1961,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "LeDragoX/Win-Debloat-Tools": {
-      "stars": 6328,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "sans-blue-team/DeepBlueCLI": {
-      "stars": 2464,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "PowerShellMafia/PowerSploit": {
-      "stars": 13073,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "I-Am-Jakoby/Flipper-Zero-BadUSB": {
-      "stars": 7302,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "FalsePhilosopher/badusb": {
-      "stars": 2085,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "love2d-community/awesome-love2d": {
-      "stars": 4590,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "NetSPI/MicroBurst": {
-      "stars": 2477,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "tibold/svg-explorer-extension": {
-      "stars": 3739,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "AutomatedLab/AutomatedLab": {
-      "stars": 2250,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "Sycnex/Windows10Debloater": {
-      "stars": 18790,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "NetSPI/PowerUpSQL": {
-      "stars": 2754,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "411Hall/JAWS": {
-      "stars": 2034,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "Orange-Cyberdefense/GOAD": {
-      "stars": 8897,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "MicrosoftDocs/PowerShell-Docs": {
-      "stars": 2599,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "dotnet/machinelearning-samples": {
-      "stars": 4690,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "YerongAI/Office-Tool": {
-      "stars": 14992,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "Arjun-Ingole/hop": {
-      "stars": 2558,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "fleschutz/PowerShell": {
-      "stars": 3330,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "S3cur3Th1sSh1t/WinPwn": {
-      "stars": 3719,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "cisagov/ScubaGear": {
-      "stars": 2875,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "safebuffer/vulnerable-AD": {
-      "stars": 2358,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "DarkCoderSc/PowerRemoteDesktop": {
-      "stars": 2245,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "nettitude/PoshC2": {
-      "stars": 2148,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "W4RH4WK/Debloat-Windows-10": {
-      "stars": 6127,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "Azure/Enterprise-Scale": {
-      "stars": 1970,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "lazywinadmin/PowerShell": {
-      "stars": 2911,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "last-byte/PersistenceSniper": {
-      "stars": 2157,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "dataplat/dbatools": {
-      "stars": 2869,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
+    "SpotX-Official/SpotX": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 24007
     },
     "ScoopInstaller/Scoop": {
-      "stars": 24914,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "hotvulcan/Thanos.sh": {
-      "stars": 2954,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "ThioJoe/Windows-Super-God-Mode": {
-      "stars": 2089,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
-    },
-    "meetrevision/playbook": {
-      "stars": 2177,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 24917
     },
     "hak5/usbrubberducky-payloads": {
-      "stars": 6255,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 6257
     },
     "davidprowe/BadBlood": {
-      "stars": 2285,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2285
     },
-    "pbatard/Fido": {
-      "stars": 2943,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
+    "zoicware/RemoveWindowsAI": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 13652
+    },
+    "Sycnex/Windows10Debloater": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 18789
+    },
+    "Integration-IT/Active-Directory-Exploitation-Cheat-Sheet": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2797
+    },
+    "monoxgas/sRDI": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2572
+    },
+    "lazywinadmin/PowerShell": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2912
+    },
+    "janikvonrotz/awesome-powershell": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 5429
+    },
+    "Micke-K/IntuneManagement": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2164
+    },
+    "W4RH4WK/Debloat-Windows-10": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 6127
+    },
+    "dataplat/dbatools": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2869
+    },
+    "mgeeky/Penetration-Testing-Tools": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 3062
+    },
+    "PowerShellMafia/PowerSploit": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 13073
+    },
+    "fleschutz/PowerShell": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 3331
+    },
+    "denverdino/k8s-for-docker-desktop": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 5023
+    },
+    "Romanitho/Winget-AutoUpdate": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2071
+    },
+    "rasta-mouse/Sherlock": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2029
+    },
+    "peewpw/Invoke-PSImage": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2185
     },
     "mandiant/commando-vm": {
-      "stars": 7858,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 7858
     },
-    "besimorhino/powercat": {
-      "stars": 2404,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
+    "0x6d69636b/windows_hardening": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2690
+    },
+    "FalsePhilosopher/badusb": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2088
+    },
+    "dafthack/MailSniper": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 3296
+    },
+    "love2d-community/awesome-love2d": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 4593
+    },
+    "itm4n/PrivescCheck": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 4051
+    },
+    "SpecterOps/BloodHound-Legacy": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 10651
+    },
+    "safebuffer/vulnerable-AD": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2358
+    },
+    "I-Am-Jakoby/Flipper-Zero-BadUSB": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 7303
+    },
+    "FuzzySecurity/PowerShell-Suite": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2752
+    },
+    "omerbsezer/Fast-Kubernetes": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 3889
+    },
+    "YerongAI/Office-Tool": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 15002
+    },
+    "Orange-Cyberdefense/GOAD": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 8904
+    },
+    "S3cur3Th1sSh1t/WinPwn": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 3719
+    },
+    "admindroid-community/powershell-scripts": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2052
+    },
+    "tibold/svg-explorer-extension": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 3739
+    },
+    "danielbohannon/Invoke-Obfuscation": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 4360
+    },
+    "MicrosoftDocs/PowerShell-Docs": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2599
+    },
+    "javaht/claude-desktop-zh-cn": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 9404
+    },
+    "411Hall/JAWS": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2035
+    },
+    "dotnet/machinelearning-samples": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 4690
+    },
+    "Cloud-Architekt/AzureAD-Attack-Defense": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2596
+    },
+    "psmux/psmux": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 4023
+    },
+    "Atlas-OS/Atlas": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 22780
+    },
+    "YOURSJEYO/claude-switcher": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 1926
+    },
+    "api0cradle/UltimateAppLockerByPassList": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2101
+    },
+    "Raphire/Win11Debloat": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 66518
+    },
+    "k8gege/K8tools": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 6260
+    },
+    "chocolatey-archive/chocolatey": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2788
+    },
+    "actions/runner-images": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 13667
+    },
+    "ChrisTitusTech/win10script": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 3472
+    },
+    "zhaoxuya520/reverse-skill": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 46730
+    },
+    "jenkinsci/docker": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 7727
     },
     "dotnet/core": {
-      "stars": 22077,
-      "recordedAt": "2026-12-22T13:29:25.9141118Z"
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 22076
+    },
+    "farag2/SophiApp-for-Windows": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 5267
+    },
+    "AutomatedLab/AutomatedLab": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2250
+    },
+    "Azure/Microsoft-Defender-for-Cloud": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 1961
+    },
+    "Disassembler0/Win10-Initial-Setup-Script": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 4617
+    },
+    "Tavris1/ComfyUI-Easy-Install": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2203
+    },
+    "pbatard/Fido": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2946
+    },
+    "Kiterlin/anti-defensive-writing": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2785
+    },
+    "sans-blue-team/DeepBlueCLI": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2464
+    },
+    "ThioJoe/Windows-Super-God-Mode": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2090
+    },
+    "nettitude/PoshC2": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2148
+    },
+    "samratashok/nishang": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 10279
+    },
+    "hak5/bashbunny-payloads": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2999
+    },
+    "Arjun-Ingole/hop": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2579
+    },
+    "0xsyr0/OSCP": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 3914
+    },
+    "JanDeDobbeleer/oh-my-posh2": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 5203
+    },
+    "dafthack/DomainPasswordSpray": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2113
+    },
+    "EmpireProject/Empire": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 7853
+    },
+    "NetSPI/PowerUpSQL": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2755
+    },
+    "meetrevision/playbook": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2177
+    },
+    "microsoft/WindowsDeveloperConfig": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 3654
+    },
+    "microsoft/sql-server-samples": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 11342
+    },
+    "devblackops/Terminal-Icons": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2962
+    },
+    "last-byte/PersistenceSniper": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2157
+    },
+    "NetSPI/MicroBurst": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2477
+    },
+    "jamesstringer90/Easy-GPU-PV": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 5565
+    },
+    "cisagov/ScubaGear": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2875
+    },
+    "mantvydasb/RedTeaming-Tactics-and-Techniques": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 4775
+    },
+    "scipag/HardeningKitty": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 1912
+    },
+    "pester/Pester": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 3408
+    },
+    "LeDragoX/Win-Debloat-Tools": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 6327
+    },
+    "cmderdev/cmder": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 27030
+    },
+    "farag2/Sophia-Script-for-Windows": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 10061
+    },
+    "ScoopInstaller/Extras": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2195
+    },
+    "Azure/Enterprise-Scale": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 1970
+    },
+    "DarkCoderSc/PowerRemoteDesktop": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2245
+    },
+    "mandiant/flare-vm": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 9455
+    },
+    "Microsoft365DSC/Microsoft365DSC": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2499
+    },
+    "dotnet/blazor": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 9232
+    },
+    "GuDaStudio/skills": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2001
+    },
+    "besimorhino/powercat": {
+      "recordedAt": "2026-12-23T13:06:18.1779994Z",
+      "stars": 2404
     }
-  }
+  },
+  "lastUpdated": "2026-12-23T13:06:27.3606054Z"
 }
